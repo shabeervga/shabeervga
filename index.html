@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shabee's WebTech Pvt Ltd — Crafting digital experiences that drive business growth. Web development, mobile apps, cloud solutions and more." />
+  <title>Shabee's WebTech Pvt Ltd</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-icon">S</span>
+        <span class="logo-text">Shabee's <span>WebTech</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary nav-cta">Get a Quote</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <span class="badge reveal">Trusted by 200+ Businesses</span>
+      <h1 class="reveal">
+        We Build Digital<br />
+        <span class="gradient-text">Experiences That Convert</span>
+      </h1>
+      <p class="hero-sub reveal">
+        From stunning websites to powerful mobile apps — Shabee's WebTech delivers
+        end-to-end technology solutions that help businesses grow faster.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#portfolio" class="btn btn-primary btn-lg">View Our Work</a>
+        <a href="#contact" class="btn btn-outline btn-lg">Start a Project</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><strong>200+</strong><span>Happy Clients</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>350+</strong><span>Projects Done</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>8+</strong><span>Years Experience</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>15</strong><span>Team Members</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What We Do</span>
+        <h2>Our Services</h2>
+        <p>We offer a full spectrum of digital services tailored to your business goals.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M4 18h40" stroke="currentColor" stroke-width="2.5"/><circle cx="10" cy="14" r="1.5" fill="currentColor"/><circle cx="15" cy="14" r="1.5" fill="currentColor"/><circle cx="20" cy="14" r="1.5" fill="currentColor"/><path d="M14 28h20M14 33h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>Custom websites and web applications built with modern technologies — fast, secure, and scalable.</p>
+          <ul class="service-tags"><li>React / Next.js</li><li>Node.js</li><li>WordPress</li></ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="14" y="4" width="20" height="40" rx="4" stroke="currentColor" stroke-width="2.5"/><path d="M14 12h20M14 36h20" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="40" r="1.5" fill="currentColor"/></svg>
+          </div>
+          <h3>Mobile Apps</h3>
+          <p>Native and cross-platform mobile apps for iOS and Android that your users will love.</p>
+          <ul class="service-tags"><li>React Native</li><li>Flutter</li><li>Swift / Kotlin</li></ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 8C15.163 8 8 15.163 8 24s7.163 16 16 16 16-7.163 16-16S32.837 8 24 8z" stroke="currentColor" stroke-width="2.5"/><path d="M8 24h32M24 8c-4 4-6 10-6 16s2 12 6 16M24 8c4 4 6 10 6 16s-2 12-6 16" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <h3>Cloud Solutions</h3>
+          <p>Migrate, manage and optimise your infrastructure on AWS, GCP or Azure with zero downtime.</p>
+          <ul class="service-tags"><li>AWS</li><li>Google Cloud</li><li>DevOps / CI-CD</li></ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="2.5"/><path d="M14 24h8M14 30h16M22 18h10" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="34" cy="14" r="4" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>UI / UX Design</h3>
+          <p>User-centric designs that look great and convert visitors into loyal customers.</p>
+          <ul class="service-tags"><li>Figma</li><li>Prototyping</li><li>Design Systems</li></ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6l4 10h10l-8 6 3 10-9-6-9 6 3-10-8-6h10z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M10 40h28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>SEO &amp; Marketing</h3>
+          <p>Data-driven SEO and digital marketing strategies that improve rankings and drive qualified traffic.</p>
+          <ul class="service-tags"><li>Technical SEO</li><li>Content Strategy</li><li>PPC</li></ul>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="20" r="8" stroke="currentColor" stroke-width="2.5"/><path d="M10 40c0-7.732 6.268-14 14-14s14 6.268 14 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>IT Consulting</h3>
+          <p>Strategic technology consulting to help you make informed decisions and stay ahead of the curve.</p>
+          <ul class="service-tags"><li>Tech Audits</li><li>Roadmapping</li><li>CTO-as-a-Service</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section about" id="about">
+    <div class="container about-inner">
+      <div class="about-visual reveal">
+        <div class="about-img-wrap">
+          <div class="about-img-card card-1">
+            <svg viewBox="0 0 80 80" fill="none"><rect width="80" height="80" rx="12" fill="#2563eb" fill-opacity=".12"/><path d="M20 56V36l20-16 20 16v20H34V44h12v12" stroke="#2563eb" stroke-width="3" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="about-img-card card-2">
+            <svg viewBox="0 0 80 80" fill="none"><rect width="80" height="80" rx="12" fill="#7c3aed" fill-opacity=".12"/><circle cx="40" cy="30" r="12" stroke="#7c3aed" stroke-width="3"/><path d="M18 62c0-12.15 9.85-22 22-22s22 9.85 22 22" stroke="#7c3aed" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+          <div class="about-badge-float">
+            <strong>8+</strong> Years of Excellence
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <span class="section-tag">About Us</span>
+        <h2>We Are Your Technology Growth Partner</h2>
+        <p>Founded in 2017, Shabee's WebTech Pvt Ltd has been at the forefront of digital innovation, helping businesses of all sizes transform their online presence and operational efficiency through cutting-edge technology solutions.</p>
+        <p>Our team of passionate developers, designers, and strategists works collaboratively to deliver solutions that not only look great but also drive measurable results for our clients.</p>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-icon">&#10003;</div>
+            <div><strong>Quality First</strong><p>Every line of code is written with craftsmanship and tested thoroughly.</p></div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">&#10003;</div>
+            <div><strong>On-Time Delivery</strong><p>We respect deadlines and keep you updated at every milestone.</p></div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">&#10003;</div>
+            <div><strong>Transparent Communication</strong><p>No jargon, no surprises — clear and honest communication always.</p></div>
+          </div>
+        </div>
+        <a href="#contact" class="btn btn-primary">Work With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section class="section portfolio" id="portfolio">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our Work</span>
+        <h2>Featured Projects</h2>
+        <p>A glimpse of the impactful solutions we've built for our clients.</p>
+      </div>
+      <div class="portfolio-filter reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+        <button class="filter-btn" data-filter="cloud">Cloud</button>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card reveal" data-category="web">
+          <div class="portfolio-thumb" style="background: linear-gradient(135deg,#1e3a5f,#2563eb)">
+            <svg viewBox="0 0 120 80" fill="none"><rect x="10" y="10" width="100" height="60" rx="4" stroke="white" stroke-opacity=".4" stroke-width="1.5"/><path d="M10 22h100" stroke="white" stroke-opacity=".4" stroke-width="1.5"/><rect x="18" y="30" width="40" height="6" rx="2" fill="white" fill-opacity=".3"/><rect x="18" y="42" width="60" height="4" rx="2" fill="white" fill-opacity=".2"/><rect x="18" y="52" width="50" height="4" rx="2" fill="white" fill-opacity=".2"/><circle cx="15" cy="16" r="2" fill="white" fill-opacity=".5"/><circle cx="21" cy="16" r="2" fill="white" fill-opacity=".5"/></svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Web App</span>
+            <h3>RetailPro Dashboard</h3>
+            <p>Real-time inventory and sales analytics platform for a retail chain with 50+ stores.</p>
+            <a href="#contact" class="portfolio-link">View Case Study →</a>
+          </div>
+        </div>
+        <div class="portfolio-card reveal" data-category="mobile">
+          <div class="portfolio-thumb" style="background: linear-gradient(135deg,#4c1d95,#7c3aed)">
+            <svg viewBox="0 0 120 80" fill="none"><rect x="44" y="8" width="32" height="64" rx="5" stroke="white" stroke-opacity=".4" stroke-width="1.5"/><path d="M44 20h32M44 60h32" stroke="white" stroke-opacity=".4" stroke-width="1.5"/><rect x="52" y="28" width="16" height="16" rx="3" fill="white" fill-opacity=".2"/><rect x="52" y="50" width="16" height="4" rx="2" fill="white" fill-opacity=".2"/><circle cx="60" cy="65" r="2" fill="white" fill-opacity=".5"/></svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Mobile App</span>
+            <h3>HealthTrack Pro</h3>
+            <p>Cross-platform wellness app with AI-powered health insights, used by 80k+ users.</p>
+            <a href="#contact" class="portfolio-link">View Case Study →</a>
+          </div>
+        </div>
+        <div class="portfolio-card reveal" data-category="cloud">
+          <div class="portfolio-thumb" style="background: linear-gradient(135deg,#064e3b,#10b981)">
+            <svg viewBox="0 0 120 80" fill="none"><path d="M30 52c-8 0-14-6-14-14s6-14 14-14c2 0 4 .4 6 1.2C38 19 45 14 54 14c12 0 20 9 20 20 0 1-.1 2-.2 3H76c6 0 10 4 10 10s-4 10-10 10H30z" stroke="white" stroke-opacity=".4" stroke-width="1.5"/><path d="M54 34v16M46 42l8 8 8-8" stroke="white" stroke-opacity=".6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Cloud</span>
+            <h3>LogiCloud Migration</h3>
+            <p>Migrated legacy infrastructure of a logistics company to AWS, reducing costs by 40%.</p>
+            <a href="#contact" class="portfolio-link">View Case Study →</a>
+          </div>
+        </div>
+        <div class="portfolio-card reveal" data-category="web">
+          <div class="portfolio-thumb" style="background: linear-gradient(135deg,#7c2d12,#f97316)">
+            <svg viewBox="0 0 120 80" fill="none"><rect x="10" y="15" width="60" height="50" rx="4" stroke="white" stroke-opacity=".4" stroke-width="1.5"/><rect x="76" y="25" width="34" height="30" rx="4" stroke="white" stroke-opacity=".4" stroke-width="1.5"/><rect x="18" y="25" width="20" height="20" rx="2" fill="white" fill-opacity=".15"/><rect x="44" y="25" width="18" height="8" rx="2" fill="white" fill-opacity=".2"/><rect x="44" y="37" width="12" height="4" rx="2" fill="white" fill-opacity=".15"/><rect x="18" y="50" width="44" height="4" rx="2" fill="white" fill-opacity=".15"/></svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">E-Commerce</span>
+            <h3>FreshMart Online Store</h3>
+            <p>Full-featured grocery e-commerce platform processing 10,000+ orders/day.</p>
+            <a href="#contact" class="portfolio-link">View Case Study →</a>
+          </div>
+        </div>
+        <div class="portfolio-card reveal" data-category="mobile">
+          <div class="portfolio-thumb" style="background: linear-gradient(135deg,#1e3a5f,#0ea5e9)">
+            <svg viewBox="0 0 120 80" fill="none"><circle cx="60" cy="40" r="24" stroke="white" stroke-opacity=".4" stroke-width="1.5"/><path d="M60 16v48M36 40h48M38 28c8 5 14 7.5 22 7.5S82 33 90 28M38 52c8-5 14-7.5 22-7.5S82 47 90 52" stroke="white" stroke-opacity=".4" stroke-width="1.5"/></svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Web App</span>
+            <h3>EduSphere LMS</h3>
+            <p>Online learning management system for 500+ courses with live class and progress tracking.</p>
+            <a href="#contact" class="portfolio-link">View Case Study →</a>
+          </div>
+        </div>
+        <div class="portfolio-card reveal" data-category="web">
+          <div class="portfolio-thumb" style="background: linear-gradient(135deg,#312e81,#6366f1)">
+            <svg viewBox="0 0 120 80" fill="none"><rect x="15" y="18" width="90" height="44" rx="6" stroke="white" stroke-opacity=".4" stroke-width="1.5"/><circle cx="37" cy="40" r="12" stroke="white" stroke-opacity=".4" stroke-width="1.5"/><path d="M55 32h40M55 40h32M55 48h36" stroke="white" stroke-opacity=".3" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Corporate</span>
+            <h3>FinVault Portal</h3>
+            <p>Secure financial client portal with document management and portfolio reporting.</p>
+            <a href="#contact" class="portfolio-link">View Case Study →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Client Love</span>
+        <h2>What Our Clients Say</h2>
+        <p>Real words from real clients who trusted us with their digital journey.</p>
+      </div>
+      <div class="testimonials-slider reveal">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Shabee's WebTech transformed our outdated website into a high-converting digital storefront. Our online sales tripled within 6 months of the launch!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#2563eb">RK</div>
+              <div>
+                <strong>Ravi Kumar</strong>
+                <span>CEO, FreshMart Retail</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"The mobile app they built for us exceeded every expectation. The team was communicative, professional, and delivered two weeks ahead of schedule."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#7c3aed">PS</div>
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>Founder, HealthTrack Pro</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Their cloud migration expertise saved us over 40% in infrastructure costs. The transition was seamless with zero downtime. Highly recommended!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#10b981">AM</div>
+              <div>
+                <strong>Ahmed Malik</strong>
+                <span>CTO, LogiCloud Systems</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Outstanding UI/UX work! Our user engagement improved by 200% after the redesign. The team truly understands what users want."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background:#f97316">SN</div>
+              <div>
+                <strong>Sara Nair</strong>
+                <span>Product Manager, EduSphere</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-controls">
+          <button class="t-btn" id="tPrev" aria-label="Previous">&#8592;</button>
+          <div class="t-dots" id="tDots"></div>
+          <button class="t-btn" id="tNext" aria-label="Next">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEAM ===== -->
+  <section class="section team" id="team">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">The People</span>
+        <h2>Meet Our Team</h2>
+        <p>Talented professionals passionate about technology and client success.</p>
+      </div>
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#1e3a5f,#2563eb)">SV</div>
+          <h3>Shabeer V G</h3>
+          <span class="team-role">Founder &amp; CEO</span>
+          <p>Full-stack visionary with 10+ years building scalable digital products.</p>
+          <div class="team-socials">
+            <a href="#" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#4c1d95,#7c3aed)">AK</div>
+          <h3>Arjun Krishnan</h3>
+          <span class="team-role">Lead Developer</span>
+          <p>React and Node.js specialist with a passion for clean, performant code.</p>
+          <div class="team-socials">
+            <a href="#" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#064e3b,#10b981)">MF</div>
+          <h3>Maya Fernandez</h3>
+          <span class="team-role">UI/UX Designer</span>
+          <p>Design thinker who turns complex problems into beautiful, intuitive interfaces.</p>
+          <div class="team-socials">
+            <a href="#" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" aria-label="Dribbble">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.025-8.04 6.4 1.73 1.358 3.92 2.166 6.29 2.166 1.42 0 2.77-.29 4-.816zm-11.62-2.073c.232-.4 3.045-5.055 8.332-6.765.135-.045.27-.084.405-.12-.26-.585-.54-1.167-.832-1.74C7.17 11.775 2.206 11.71 1.756 11.7l-.004.312c0 2.633.998 5.037 2.634 6.855zm-2.42-8.955c.46.008 4.683.026 9.477-1.248-1.698-3.018-3.53-5.558-3.8-5.928-2.868 1.35-5.01 3.99-5.676 7.176zM9.6 2.052c.282.38 2.145 2.914 3.822 6 3.645-1.365 5.19-3.44 5.373-3.702-1.81-1.61-4.19-2.586-6.795-2.586-.825 0-1.63.1-2.4.285zm10.335 3.483c-.218.29-1.935 2.493-5.724 4.04.24.49.47.985.68 1.486.08.18.15.36.22.53 3.41-.43 6.8.26 7.14.33-.02-2.42-.88-4.64-2.314-6.386z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="team-card reveal">
+          <div class="team-avatar" style="background:linear-gradient(135deg,#7c2d12,#f97316)">RP</div>
+          <h3>Rahul Pillai</h3>
+          <span class="team-role">Cloud Architect</span>
+          <p>AWS certified solutions architect specialising in serverless and microservices.</p>
+          <div class="team-socials">
+            <a href="#" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="#" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section contact" id="contact">
+    <div class="container contact-inner">
+      <div class="contact-info reveal">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Let's Build Something Great Together</h2>
+        <p>Have a project in mind? We'd love to hear about it. Drop us a message and we'll get back to you within 24 hours.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <strong>Office Address</strong>
+              <p>Tech Park, Kochi, Kerala 682030, India</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <strong>Phone</strong>
+              <p>+91 90 1234 5678</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="currentColor"/></svg>
+            </div>
+            <div>
+              <strong>Email</strong>
+              <p>hello@shabeeswebtech.com</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Inquiry" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option value="">Select a service</option>
+              <option>Web Development</option>
+              <option>Mobile App Development</option>
+              <option>Cloud Solutions</option>
+              <option>UI/UX Design</option>
+              <option>SEO &amp; Marketing</option>
+              <option>IT Consulting</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-full">
+            <span>Send Message</span>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="form-success" id="formSuccess">Your message has been sent! We'll be in touch within 24 hours.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon">S</span>
+          <span class="logo-text">Shabee's <span>WebTech</span></span>
+        </a>
+        <p>Crafting digital experiences that drive real business growth. Your trusted technology partner since 2017.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Mobile Apps</a></li>
+            <li><a href="#services">Cloud Solutions</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">SEO &amp; Marketing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#team">Our Team</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>Tech Park, Kochi</li>
+            <li>Kerala 682030, India</li>
+            <li>+91 90 1234 5678</li>
+            <li>hello@shabeeswebtech.com</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Shabee's WebTech Pvt Ltd. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
